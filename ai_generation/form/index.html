@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Form - All HTML Inputs</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+    body {
+      background: linear-gradient(145deg, #000000, #111111, #1b1b1b);
+      color: #f1f1f1;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .form-container {
+      background: rgba(25, 25, 25, 0.95);
+      padding: 35px;
+      border-radius: 12px;
+      max-width: 700px;
+      width: 100%;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+      border: 1px solid #333;
+      backdrop-filter: blur(6px);
+    }
+    h2 {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 25px;
+      color: #ffffff;
+      letter-spacing: 1px;
+    }
+    fieldset {
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 25px;
+    }
+    legend {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #ddd;
+      padding: 0 8px;
+    }
+    label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: #ccc;
+    }
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid #444;
+      background-color: #111;
+      color: #fff;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+      transition: all 0.2s ease-in-out;
+    }
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #888;
+      box-shadow: 0 0 6px rgba(255, 255, 255, 0.2);
+      outline: none;
+    }
+    .inline-group {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+    .inline-group label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #bbb;
+    }
+    textarea {
+      resize: vertical;
+    }
+    /* Progress & Meter */
+    progress,
+    meter {
+      width: 100%;
+      height: 10px;
+      margin-bottom: 16px;
+    }
+    /* Button Styles */
+    .btn-group {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    button {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s;
+      background: linear-gradient(135deg, #2c2c2c, #3a3a3a);
+      color: #fff;
+    }
+    button:hover {
+      background: linear-gradient(135deg, #444, #555);
+    }
+    button:active {
+      transform: scale(0.98);
+    }
+    /* Responsive */
+    @media (max-width: 600px) {
+      .form-container {
+        padding: 25px;
+      }
+      button {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form action="https://Microsoft.com">
+    <h2>Complete Soldier Form</h2>
+
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter full name" value="Ibrahim Ali Warsame" />
+
+      <label>Email</label>
+      <input type="email" placeholder="Enter email" value="ibrahim@example.com" />
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter password" value="password123" />
+
+      <label>Phone</label>
+      <input type="tel" placeholder="123-456-7890" value="252-612-345678" />
+
+      <label>Age</label>
+      <input type="number" min="18" max="99" value="16" />
+
+      <label>Gender</label>
+      <div class="inline-group">
+        <label><input type="radio" name="gender" checked /> Male</label>
+        <label><input type="radio" name="gender" /> Female</label>
+        <label><input type="radio" name="gender" /> Other</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Dates & Selections</legend>
+      <label>Date of Birth</label>
+      <input type="date" value="2009-08-15" />
+
+      <label>Preferred Meeting Time</label>
+      <input type="time" value="14:30" />
+
+      <label>Favorite Month</label>
+      <input type="month" value="2025-11" />
+
+      <label>Week Selection</label>
+      <input type="week" value="2025-W44" />
+
+      <label>Rank</label>
+      <select>
+        <option value="">-- Select Rank --</option>
+        <option selected>Private</option>
+        <option>Sergeant</option>
+        <option>Captain</option>
+        <option>Major</option>
+        <option>Colonel</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional Inputs</legend>
+      <label>Upload File</label>
+      <input type="file" />
+
+      <label>Favorite Color</label>
+      <input type="color" value="#ff0000" />
+
+      <label>Skill Level</label>
+      <input type="range" min="0" max="100" value="50" />
+
+      <label>Website</label>
+      <input type="url" placeholder="https://example.com" value="https://ibrahimportfolio.com" />
+
+      <label>Search</label>
+      <input type="search" placeholder="Search here..." value="HTML tutorial" />
+
+      <label>Textarea</label>
+      <textarea rows="3">I love coding and playing football.</textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Status Indicators</legend>
+      <label>Progress</label>
+      <progress value="70" max="100"></progress>
+
+      <label>Performance Meter</label>
+      <meter value="0.8" min="0" max="1"></meter>
+    </fieldset>
+
+    <fieldset>
+      <legend>Actions</legend>
+      <div class="btn-group">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button" onclick="alert('Saved!')">Save</button>
+      </div>
+    </fieldset>
+  </form>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Semantic Website</title>
+  <style>
+    /* Basic reset + layout */
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+      margin: 0;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 18px;
+    }
+
+    header.site-header {
+      background: #fff;
+      padding: 24px;
+      border-radius: 8px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.06);
+      margin-bottom: 16px;
+    }
+
+    header.site-header h1 { margin: 0 0 6px; font-size: 28px; }
+    header.site-header p { margin: 0; color: #666; }
+
+    nav.main-nav {
+      background: #fff;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      border-radius: 6px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.04);
+    }
+    nav.main-nav ul { margin: 0; padding: 0 0 0 18px; }
+    nav.main-nav li { margin: 6px 0; }
+
+    /* Two-column layout */
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 18px;
+    }
+
+    main {
+      background: #fff;
+      padding: 18px;
+      border-radius: 8px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.04);
+    }
+
+    aside.sidebar {
+      background: #fff;
+      padding: 18px;
+      border-radius: 8px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.04);
+      height: fit-content;
+    }
+
+    article.post { margin-bottom: 18px; }
+    .card {
+      border: 1px solid #eee;
+      padding: 14px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: #fff;
+    }
+
+    h2 { margin-top: 0; }
+    footer.site-footer {
+      margin-top: 18px;
+      background: #fff;
+      padding: 12px 18px;
+      border-radius: 8px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.04);
+      color: #666;
+      font-size: 14px;
+    }
+
+    figure {
+      margin: 0;
+      padding: 0;
+    }
+    figure img { width: 100%; border-radius: 6px; display:block; }
+
+    address { font-style: normal; color: #666; }
+
+    /* small responsive */
+    @media (max-width: 860px) {
+      .content { grid-template-columns: 1fr; }
+      nav.main-nav ul { padding-left: 12px; display:flex; gap:12px; }
+      nav.main-nav li { list-style: none; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <h1>My Semantic Website</h1>
+      <p>This is an example of all HTML5 semantic tags.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <!-- Main content area -->
+      <main role="main" aria-labelledby="main-heading">
+        <h2 id="main-heading">Article Title</h2>
+
+        <!-- Author & metadata using time/address -->
+        <div class="card" style="font-size:0.95rem; color:#555;">
+          <p>Written by <strong>John Doe</strong></p>
+          <p>Published: <time datetime="2025-11-01">November 1, 2025</time></p>
+          <p>Contact: <address>john@example.com</address></p>
+        </div>
+
+        <!-- Article with sections -->
+        <article class="post" aria-labelledby="post-intro">
+          <section class="card" id="post-intro">
+            <h3>Introduction</h3>
+            <p>This section introduces the topic using semantic elements. <mark>Important phrase</mark> is highlighted with the <code>&lt;mark&gt;</code> element.</p>
+          </section>
+
+          <section class="card" aria-labelledby="details-heading">
+            <h3 id="details-heading">Details</h3>
+            <p>This section goes into detail about the subject.</p>
+            <figure>
+              <img src="https://via.placeholder.com/800x300.png?text=Semantic+HTML+Example" alt="Example layout screenshot" />
+              <figcaption>Figure: A screenshot-like example. (Using &lt;figure&gt; &amp; &lt;figcaption&gt;)</figcaption>
+            </figure>
+          </section>
+
+          <section class="card" aria-labelledby="more-heading">
+            <h3 id="more-heading">More Information</h3>
+            <p>Use semantic tags to describe the structure of a document so assistive tech and search engines understand it better.</p>
+
+            <details>
+              <summary>Click to expand notes</summary>
+              <p>Details/summary are helpful for extra content that can be toggled open or closed.</p>
+            </details>
+          </section>
+        </article>
+
+        <!-- Secondary article to show multiple article elements -->
+        <article class="card" aria-labelledby="a2">
+          <h3 id="a2">Another Article</h3>
+          <p>This is a second article to demonstrate multiple &lt;article&gt; elements in the main area.</p>
+        </article>
+      </main>
+
+      <!-- Sidebar / aside -->
+      <aside class="sidebar" role="complementary" aria-label="Sidebar">
+        <h4>Sidebar</h4>
+        <p>This is an aside for related links or content.</p>
+
+        <nav aria-label="Sidebar links">
+          <ul>
+            <li><a href="#related1">Related 1</a></li>
+            <li><a href="#related2">Related 2</a></li>
+            <li><a href="#related3">Related 3</a></li>
+          </ul>
+        </nav>
+
+        <section style="margin-top:12px;">
+          <h5>Address</h5>
+          <address>
+            Safe Technology System Solution PLC<br />
+            Jigjiga, Ethiopia
+          </address>
+        </section>
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <p>&copy; <time datetime="2025">2025</time> My Semantic Website — All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

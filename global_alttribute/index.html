@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Attributes in Action</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #fafafa;
+        }
+
+        .box {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        .highlight {
+            background: #e0f7ff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="main-title" title="This is the main heading">Global Attributes in Action</h1>
+
+    <!-- Editable Text Example -->
+    <div class="box" id="editable-box" contenteditable="true" title="You can edit this text!">
+        ✏ Edit me and see how global attributes work!
+    </div>
+
+    <!-- Hidden Attribute Example -->
+    <p id="hidden-text" hidden>
+        You can't see this because it is hidden! (hidden attribute)
+    </p>
+
+    <!-- Draggable Example -->
+    <div class="box highlight" id="drag-box" draggable="true" title="Drag me if you can!">
+        🖱 You can drag this element!
+    </div>
+
+    <!-- Language attribute -->
+    <p class="box" lang="ar" title="This text is using Arabic language attribute">
+        مرحبا بكم في HTML! (Arabic language example)
+    </p>
+
+    <!-- Data Attribute Example -->
+    <button class="box" id="info-btn" data-user="JohnDoe" title="This button contains a data attribute">
+        Click me to check data-user attribute (Open DevTools → Inspect)
+    </button>
+
+    <!-- Tabindex Example -->
+    <div class="box" title="Tab order set using tabindex">
+        <input tabindex="2" placeholder="Tab 2 Input Field">
+        <input tabindex="1" placeholder="Tab 1 Input Field">
+    </div>
+
+    <!-- Inline Style Example -->
+    <p class="box" style="color: red; font-weight: bold; background: #ffe6e6;" title="Using inline style attribute">
+        This paragraph uses the <strong>style</strong> global attribute.
+    </p>
+
+    <!-- Spellcheck and contenteditable -->
+    <div class="box" spellcheck="true" contenteditable="true" title="You can edit and spellcheck this!">
+        Typpe annythinng heer! (spellcheck enabled ✅)
+    </div>
+
+    <!-- ID + Class + Title -->
+    <footer class="box footer-section" id="page-footer" title="Footer section">
+        © 2025 — All Rights Reserved ✅
+    </footer>
+
+</body>
+</html>
